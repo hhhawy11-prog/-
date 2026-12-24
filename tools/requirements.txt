@@ -1,0 +1,4 @@
+# Only needed when regenerating data, assets or the browser preview.
+# The iOS app itself has no Python or network dependencies.
+Pillow>=10
+lunar_python==1.5.0

@@ -1,0 +1,468 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E87B515013B93B86E260D0D3 /* MonoCalendarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91A382CB41DF25FD9689E9A9; };
+		94914C3B94422F0EAEF83713 /* CalendarScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DD7B9AC30BF7F92E3A4ACA6; };
+		9FB58421D48C26991EC86CAC /* DayKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78EF384E0D5A67B29B0B75ED; };
+		49F3774464C8C8DC10DA1D74 /* Holiday.swift in Sources */ = {isa = PBXBuildFile; fileRef = 795B6F856AE4699DE79B1274; };
+		7044B83A03FC29DB9DEBF881 /* CalendarMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0B3E429062A1A30149E1A62; };
+		0A7259DFBE869D2928A8D293 /* LunarDate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F34BF475FB8D52A665B55EDA; };
+		59A891446A62A24145E87680 /* HolidayEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EFC81C96471EF72D40FEFC7; };
+		C63B85B2C584F3A110CDF0C5 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7663DEAE8D774F2D0E9AE711; };
+		A2BAEEA0411A40FA568930AB /* DayCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93A1850471974CAC7FF1AE50; };
+		792305217FCC840E9F1BC812 /* SelectedDayCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B51C950E0AB6C0934FAD9D21; };
+		B468A8790C92BD1782B3C389 /* MonthHolidayList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43155180A1BB9E243FA69C47; };
+		043811520F1983798EA62E5E /* SettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 930292397299B13319D6D612; };
+		112C4E293280701BF7A66B0A /* holidays.json in Resources */ = {isa = PBXBuildFile; fileRef = 1320E3D7FD59F8E4CFC660D0; };
+		63F5BACF8E2540E45D507E9D /* solar_terms.json in Resources */ = {isa = PBXBuildFile; fileRef = 42641F47CE6F440B486076B5; };
+		2111C619A865DDCC42934E21 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E855736194A66504DDC1655E; };
+		71D7C037D1207164F6850B25 /* DayKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78EF384E0D5A67B29B0B75ED; };
+		667B92C474F6936CF5F8020B /* Holiday.swift in Sources */ = {isa = PBXBuildFile; fileRef = 795B6F856AE4699DE79B1274; };
+		0177E6D89C6EFB698C155D23 /* CalendarMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0B3E429062A1A30149E1A62; };
+		61B78FA62C7ACCA5573168D7 /* LunarDate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F34BF475FB8D52A665B55EDA; };
+		FD7F43BDC86B1A1E1EB7FF69 /* HolidayEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EFC81C96471EF72D40FEFC7; };
+		980ABA6AA981B111A2683294 /* HolidayEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82082D6CC0BC4C212960BB28; };
+		8B84D31ED4A2F2DAD4DB7C44 /* holidays.json in Resources */ = {isa = PBXBuildFile; fileRef = 1320E3D7FD59F8E4CFC660D0; };
+		DDB283E48D5E2BBED16C5F47 /* solar_terms.json in Resources */ = {isa = PBXBuildFile; fileRef = 42641F47CE6F440B486076B5; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5DD7B9AC30BF7F92E3A4ACA6 /* CalendarScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CalendarScreen.swift"; sourceTree = "<group>"; };
+		91A382CB41DF25FD9689E9A9 /* MonoCalendarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MonoCalendarApp.swift"; sourceTree = "<group>"; };
+		78EF384E0D5A67B29B0B75ED /* DayKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DayKey.swift"; sourceTree = "<group>"; };
+		795B6F856AE4699DE79B1274 /* Holiday.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Holiday.swift"; sourceTree = "<group>"; };
+		E855736194A66504DDC1655E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		1320E3D7FD59F8E4CFC660D0 /* holidays.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "holidays.json"; sourceTree = "<group>"; };
+		42641F47CE6F440B486076B5 /* solar_terms.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "solar_terms.json"; sourceTree = "<group>"; };
+		D0B3E429062A1A30149E1A62 /* CalendarMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CalendarMath.swift"; sourceTree = "<group>"; };
+		9EFC81C96471EF72D40FEFC7 /* HolidayEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HolidayEngine.swift"; sourceTree = "<group>"; };
+		F34BF475FB8D52A665B55EDA /* LunarDate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LunarDate.swift"; sourceTree = "<group>"; };
+		93A1850471974CAC7FF1AE50 /* DayCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DayCell.swift"; sourceTree = "<group>"; };
+		43155180A1BB9E243FA69C47 /* MonthHolidayList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MonthHolidayList.swift"; sourceTree = "<group>"; };
+		B51C950E0AB6C0934FAD9D21 /* SelectedDayCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SelectedDayCard.swift"; sourceTree = "<group>"; };
+		930292397299B13319D6D612 /* SettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsSheet.swift"; sourceTree = "<group>"; };
+		7663DEAE8D774F2D0E9AE711 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme.swift"; sourceTree = "<group>"; };
+		82082D6CC0BC4C212960BB28 /* HolidayEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HolidayEngineTests.swift"; sourceTree = "<group>"; };
+		84337AD8D27FCD69AF2C4FC2 /* MonoCalendar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MonoCalendar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DFDED23FA58339F9273F6C84 /* MonoCalendarTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MonoCalendarTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		518DA81DB9B99529C0C0AEBE = {
+			isa = PBXGroup;
+			children = (
+				A28FEE9A8C4519BB9F89D1B6 /* MonoCalendar */,
+				D6F5652A9CBBDC1E4BB4CEE3 /* MonoCalendarTests */,
+				2F3A6B1E78F896718625FF06 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2F3A6B1E78F896718625FF06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				84337AD8D27FCD69AF2C4FC2 /* MonoCalendar.app */,
+				DFDED23FA58339F9273F6C84 /* MonoCalendarTests.xctest */,
+			);
+			path = "Products";
+			sourceTree = "<group>";
+		};
+		D1D0524B025E57AFFF263442 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				5DD7B9AC30BF7F92E3A4ACA6 /* CalendarScreen.swift */,
+				91A382CB41DF25FD9689E9A9 /* MonoCalendarApp.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		A1C86A29E589D48EC70B6A32 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				78EF384E0D5A67B29B0B75ED /* DayKey.swift */,
+				795B6F856AE4699DE79B1274 /* Holiday.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		609874F33224C0C09F1FEE42 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D0B3E429062A1A30149E1A62 /* CalendarMath.swift */,
+				9EFC81C96471EF72D40FEFC7 /* HolidayEngine.swift */,
+				F34BF475FB8D52A665B55EDA /* LunarDate.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		38DF21AEF4612506D6BE5CBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				93A1850471974CAC7FF1AE50 /* DayCell.swift */,
+				43155180A1BB9E243FA69C47 /* MonthHolidayList.swift */,
+				B51C950E0AB6C0934FAD9D21 /* SelectedDayCard.swift */,
+				930292397299B13319D6D612 /* SettingsSheet.swift */,
+				7663DEAE8D774F2D0E9AE711 /* Theme.swift */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		887A6F90336FF23D95C3914B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E855736194A66504DDC1655E /* Assets.xcassets */,
+				1320E3D7FD59F8E4CFC660D0 /* holidays.json */,
+				42641F47CE6F440B486076B5 /* solar_terms.json */,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		A28FEE9A8C4519BB9F89D1B6 /* MonoCalendar */ = {
+			isa = PBXGroup;
+			children = (
+				D1D0524B025E57AFFF263442 /* App */,
+				A1C86A29E589D48EC70B6A32 /* Models */,
+				609874F33224C0C09F1FEE42 /* Services */,
+				38DF21AEF4612506D6BE5CBE /* Views */,
+				887A6F90336FF23D95C3914B /* Resources */,
+			);
+			path = "MonoCalendar";
+			sourceTree = "<group>";
+		};
+		D6F5652A9CBBDC1E4BB4CEE3 /* MonoCalendarTests */ = {
+			isa = PBXGroup;
+			children = (
+				82082D6CC0BC4C212960BB28 /* HolidayEngineTests.swift */,
+			);
+			path = "MonoCalendarTests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		44086AC38F580DDA340DB7B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXResourcesBuildPhase section */
+		F6AD09023A80268DFA48D911 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				112C4E293280701BF7A66B0A /* holidays.json in Resources */,
+				63F5BACF8E2540E45D507E9D /* solar_terms.json in Resources */,
+				2111C619A865DDCC42934E21 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		C4BB4888821B00A15964B0CF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E87B515013B93B86E260D0D3 /* MonoCalendarApp.swift in Sources */,
+				94914C3B94422F0EAEF83713 /* CalendarScreen.swift in Sources */,
+				9FB58421D48C26991EC86CAC /* DayKey.swift in Sources */,
+				49F3774464C8C8DC10DA1D74 /* Holiday.swift in Sources */,
+				7044B83A03FC29DB9DEBF881 /* CalendarMath.swift in Sources */,
+				0A7259DFBE869D2928A8D293 /* LunarDate.swift in Sources */,
+				59A891446A62A24145E87680 /* HolidayEngine.swift in Sources */,
+				C63B85B2C584F3A110CDF0C5 /* Theme.swift in Sources */,
+				A2BAEEA0411A40FA568930AB /* DayCell.swift in Sources */,
+				792305217FCC840E9F1BC812 /* SelectedDayCard.swift in Sources */,
+				B468A8790C92BD1782B3C389 /* MonthHolidayList.swift in Sources */,
+				043811520F1983798EA62E5E /* SettingsSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+/* Begin PBXFrameworksBuildPhase section */
+		3D07648248C5FAF725A9C63C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXResourcesBuildPhase section */
+		CA1DF0499DC4BC41AB89C086 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B84D31ED4A2F2DAD4DB7C44 /* holidays.json in Resources */,
+				DDB283E48D5E2BBED16C5F47 /* solar_terms.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		107341D58293DA837753B0FF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71D7C037D1207164F6850B25 /* DayKey.swift in Sources */,
+				667B92C474F6936CF5F8020B /* Holiday.swift in Sources */,
+				0177E6D89C6EFB698C155D23 /* CalendarMath.swift in Sources */,
+				61B78FA62C7ACCA5573168D7 /* LunarDate.swift in Sources */,
+				FD7F43BDC86B1A1E1EB7FF69 /* HolidayEngine.swift in Sources */,
+				980ABA6AA981B111A2683294 /* HolidayEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000001 /* MonoCalendar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D97B77EAD2380603A3F2A82 /* Build configuration list for PBXNativeTarget "MonoCalendar" */;
+			buildPhases = (
+				C4BB4888821B00A15964B0CF /* Sources */,
+				44086AC38F580DDA340DB7B6 /* Frameworks */,
+				F6AD09023A80268DFA48D911 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "MonoCalendar";
+			productName = "MonoCalendar";
+			productReference = 84337AD8D27FCD69AF2C4FC2 /* MonoCalendar.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A10000000000000000000002 /* MonoCalendarTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0F471B4923D46E58DCE40A0E /* Build configuration list for PBXNativeTarget "MonoCalendarTests" */;
+			buildPhases = (
+				107341D58293DA837753B0FF /* Sources */,
+				3D07648248C5FAF725A9C63C /* Frameworks */,
+				CA1DF0499DC4BC41AB89C086 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "MonoCalendarTests";
+			productName = "MonoCalendarTests";
+			productReference = DFDED23FA58339F9273F6C84 /* MonoCalendarTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000003 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A10000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A10000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 1F4E3D13C2320EDA50221924 /* Build configuration list for PBXProject "MonoCalendar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 2F3A6B1E78F896718625FF06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000001 /* MonoCalendar */,
+				A10000000000000000000002 /* MonoCalendarTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		4A43692AD8BCEEB8B727C85B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = "gnu17";
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = "0";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = "iphoneos";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = "5.0";
+			};
+			name = Debug;
+		};
+		C28449456A5A705A7479770B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = "gnu17";
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				SDKROOT = "iphoneos";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = "5.0";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0615050D04BD2DC4E6CFFAFF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "AccentColor";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "1";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "墨历";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = "1.0.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.monocalendar";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		2761849A6D0E26CA4E1817A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "AccentColor";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "1";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "墨历";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = "1.0.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.monocalendar";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		FC45C70AF9BBBC9692F6FCD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "1";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = "1.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.monocalendar.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		3B9DBBBF25E35C4FAE79C30C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "1";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = "1.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.monocalendar.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1F4E3D13C2320EDA50221924 /* Build configuration list for PBXProject "MonoCalendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A43692AD8BCEEB8B727C85B /* Debug */,
+				C28449456A5A705A7479770B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1D97B77EAD2380603A3F2A82 /* Build configuration list for PBXNativeTarget "MonoCalendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0615050D04BD2DC4E6CFFAFF /* Debug */,
+				2761849A6D0E26CA4E1817A1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0F471B4923D46E58DCE40A0E /* Build configuration list for PBXNativeTarget "MonoCalendarTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC45C70AF9BBBC9692F6FCD0 /* Debug */,
+				3B9DBBBF25E35C4FAE79C30C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = A10000000000000000000003 /* Project object */;
+}

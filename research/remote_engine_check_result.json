@@ -1,0 +1,56 @@
+{
+  "code": 0,
+  "okToCache": true,
+  "timedOut": false,
+  "stdout": [
+    {
+      "text": "REMOTE_CHECK_DONE checks=764 failures=0"
+    },
+    {
+      "text": "REMOTE_ENGINE_CHECK_PASSED"
+    }
+  ],
+  "stderr": [],
+  "truncated": false,
+  "execTime": 5793,
+  "processExecutionResultTime": 0.026168999960646033,
+  "didExecute": true,
+  "buildResult": {
+    "inputFilename": "example.swift",
+    "code": 0,
+    "okToCache": true,
+    "timedOut": false,
+    "stdout": [],
+    "stderr": [],
+    "truncated": false,
+    "execTime": 9400,
+    "processExecutionResultTime": 0.0032660001888871193,
+    "instructionSet": "amd64",
+    "buildEnvSetupTime": 0,
+    "downloads": [],
+    "executableFilename": "/nosym/tmp/compiler-explorer-compilerxAKtqm/output.s",
+    "compilationOptions": [
+      "-g",
+      "-o",
+      "/app/output.s",
+      "/app/example.swift"
+    ],
+    "preparedLdPaths": [
+      "/opt/compiler-explorer/swift-5.10/usr/lib",
+      "/opt/compiler-explorer/swift-5.10/usr/lib32",
+      "/opt/compiler-explorer/swift-5.10/usr/lib64"
+    ],
+    "defaultExecOptions": {
+      "timeoutMs": 20000,
+      "timeoutSubject": "compilation",
+      "maxErrorOutput": 5000,
+      "env": {
+        "LD_LIBRARY_PATH": "",
+        "PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin",
+        "HOME": "/home/ce"
+      }
+    },
+    "packageStoreTime": 343
+  },
+  "queueTime": 47
+}
